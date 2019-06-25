@@ -2,7 +2,7 @@ To update images in the homepage carousel, browse to the [media library](http://
 
 ![Toggle](https://i.imgur.com/HQw1nN5.png)
 
-Text entered in the "caption" field above the "Homepage Hero" checkbox will be displayed on the homepage. To create a line-break use `<br>` for example "Amazing<br>Dreams" will display as:
+Text entered in the "caption" field above the "Homepage Hero" checkbox will be displayed on the homepage. To create a line-break use `<br>` for example `"Amazing<br>Dreams"` will display as:
 
 ### Amazing
 ### Dreams
