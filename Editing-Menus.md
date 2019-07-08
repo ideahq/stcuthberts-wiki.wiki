@@ -1,4 +1,4 @@
-To change pages that appear in top-level and side-bar menus, navigate to [https://www.stcuthberts.school.nz/wordpress/wp-admin/nav-menus.php](Appearance > Menus) in the main admin navigation.
+To change pages that appear in top-level and side-bar menus, navigate to [Appearance/Menus](https://www.stcuthberts.school.nz/wordpress/wp-admin/nav-menus.php) in the main admin navigation.
 
 Choose the menu you'd like to edit at the top of the page
 
